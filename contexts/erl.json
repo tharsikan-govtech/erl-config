@@ -27,6 +27,10 @@
     "fuelType": "erl:fuelType",
     "engineCapacityCc": { "@id": "erl:engineCapacityCc", "@type": "xsd:integer" },
     "colour": "erl:colour",
-    "province": "erl:province"
+    "province": "erl:province",
+
+    "registeredOwnerName": "erl:registeredOwnerName",
+    "licenceStatus": "erl:licenceStatus",
+    "vehicleStatus": "erl:vehicleStatus"
   }
 }
